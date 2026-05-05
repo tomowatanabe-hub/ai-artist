@@ -1,0 +1,19 @@
+# 音源ファイル（大容量のためGitHub管理対象外）
+*.mp3
+*.mp4
+*.wav
+*.aac
+*.flac
+
+# 画像ファイル（大容量のもの）
+*.psd
+*.ai
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# その他
+*.log
+*.tmp
